@@ -1,0 +1,19 @@
+# Ambienti virtuali Python
+venv/
+env/
+.env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurazione ambiente locale (Credenziali, ecc. MAI COMMITTARLO!)
+.env
+
+# Output dell'Agente
+recaps/
+
+# File specifici del S.O.
+.DS_Store
+Thumbs.db

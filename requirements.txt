@@ -1,0 +1,3 @@
+imap-tools
+google-genai
+python-dotenv
